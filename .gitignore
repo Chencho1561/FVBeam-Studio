@@ -1,0 +1,250 @@
+# ============================================================
+# PYTHON
+# ============================================================
+
+# Directorios donde Python almacena el bytecode de los módulos
+# importados para acelerar su carga en futuras ejecuciones.
+__pycache__/
+
+# Archivos de bytecode (.pyc, .pyo) y extensiones compiladas
+# de Python para Windows (.pyd).
+*.py[cod]
+
+# Archivos compilados por Jython, una implementación de Python.
+*$py.class
+
+# Directorios que contienen pruebas del proyecto.
+# test/
+
+
+# ============================================================
+# ENTORNOS VIRTUALES
+# ============================================================
+
+# Los entornos virtuales contienen el intérprete de Python,
+# las dependencias instaladas y configuraciones específicas
+# del sistema operativo.
+
+# Entorno virtual oculto, convención habitual en proyectos Python.
+.venv/
+
+# Entorno virtual creado normalmente mediante el módulo venv.
+venv/
+
+# Nombres alternativos utilizados para entornos virtuales.
+env/
+ENV/
+
+# Directorios locales de configuración y entornos de Conda.
+.conda/
+
+# Metadatos de los paquetes instalados en un entorno Conda.
+conda-meta/
+
+
+# ============================================================
+# CONDA Y METADATOS DE PAQUETES
+# ============================================================
+
+# Archivos comprimidos de paquetes distribuidos mediante Conda.
+*.conda
+
+# Directorios con metadatos de paquetes Python generados
+# por setuptools, como versiones, dependencias y autores.
+*.egg-info/
+
+# Directorio de dependencias temporales utilizado por setuptools.
+.eggs/
+
+
+# ============================================================
+# EMPAQUETADO Y COMPILACIÓN
+# ============================================================
+
+# Directorio con archivos intermedios generados durante
+# la compilación o construcción de un paquete Python.
+build/
+
+# Directorio con los paquetes finales preparados para distribuir,
+# como archivos .whl y .tar.gz.
+dist/
+
+# Paquetes Python en formato Egg, anterior al formato Wheel.
+*.egg
+
+# Metadatos temporales generados por pip durante determinados
+# procesos de construcción de paquetes Wheel.
+pip-wheel-metadata/
+
+
+# ============================================================
+# PRUEBAS AUTOMATIZADAS Y COBERTURA DE CÓDIGO
+# ============================================================
+
+# Caché generada por pytest para almacenar información sobre
+# ejecuciones anteriores, pruebas fallidas y estados internos.
+.pytest_cache/
+
+# Archivo generado por coverage.py que almacena información
+# sobre qué partes del código se han ejecutado durante las pruebas.
+.coverage
+
+# Archivos adicionales de cobertura, utilizados principalmente
+# cuando se ejecutan pruebas en paralelo.
+.coverage.*
+
+# Directorio con informes HTML de cobertura de código.
+# Permite visualizar qué líneas han sido ejecutadas y cuáles no.
+htmlcov/
+
+# Entornos virtuales y archivos generados por tox, herramienta
+# que permite probar un proyecto con diferentes versiones de Python.
+.tox/
+
+# Entornos y archivos generados por nox, herramienta utilizada
+# para automatizar pruebas, análisis y otras tareas de desarrollo.
+.nox/
+
+
+# ============================================================
+# COMPROBADORES DE TIPOS Y ANALIZADORES DE CÓDIGO
+# ============================================================
+
+# Caché generada por Mypy para acelerar la comprobación
+# estática de los tipos de datos del código Python.
+.mypy_cache/
+
+# Directorio local asociado a Pyright, si alguna herramienta
+# o configuración del proyecto lo genera.
+.pyright/
+
+# Caché generada por Ruff, herramienta utilizada para detectar
+# errores, comprobar el estilo y formatear código Python.
+.ruff_cache/
+
+
+# ============================================================
+# JUPYTER NOTEBOOK
+# ============================================================
+
+# Directorios con puntos de restauración automáticos de Jupyter.
+# Contienen versiones guardadas de los notebooks (.ipynb).
+# Se ignoran las copias, pero no los notebooks originales.
+.ipynb_checkpoints/
+
+
+# ============================================================
+# VISUAL STUDIO CODE
+# ============================================================
+
+# Ignora inicialmente todos los archivos de configuración
+# de VS Code almacenados dentro del directorio .vscode.
+.vscode/*
+
+# Las siguientes reglas comienzan con "!" para indicar
+# excepciones. Estos archivos sí podrán incluirse en Git.
+
+# Configuración de VS Code específica del proyecto.
+!.vscode/settings.json
+
+# Lista de extensiones recomendadas para trabajar en el proyecto.
+!.vscode/extensions.json
+
+# Configuración de ejecución y depuración de programas.
+!.vscode/launch.json
+
+# Configuración de tareas automatizadas de VS Code.
+!.vscode/tasks.json
+
+# Archivos de espacios de trabajo de VS Code.
+*.code-workspace
+
+
+# ============================================================
+# OTROS IDE Y EDITORES DE TEXTO
+# ============================================================
+
+# Directorio de configuración de los IDE de JetBrains,
+# como PyCharm, IntelliJ IDEA y otros.
+.idea/
+
+# Archivos temporales generados por Vim mientras se edita
+# un documento, utilizados para recuperar cambios no guardados.
+*.swp
+
+# Variante adicional de los archivos temporales de Vim,
+# generada cuando ya existe otro archivo de intercambio.
+*.swo
+
+
+# ============================================================
+# ARCHIVOS DEL SISTEMA OPERATIVO
+# ============================================================
+
+# Archivo generado automáticamente por macOS para almacenar
+# preferencias de visualización de carpetas en Finder,
+# como posiciones de iconos y modos de visualización.
+.DS_Store
+
+# Archivo generado por Windows para almacenar una caché
+# de las miniaturas de imágenes y otros archivos.
+Thumbs.db
+
+
+# ============================================================
+# VARIABLES DE ENTORNO, CREDENCIALES Y SECRETOS
+# ============================================================
+
+# Archivo de variables de entorno que puede contener información
+# sensible, como contraseñas, tokens, claves API, credenciales
+# de bases de datos y configuraciones privadas.
+.env
+
+# Variantes del archivo de variables de entorno utilizadas
+# para diferentes configuraciones o fases del desarrollo.
+.env.*
+
+# Excepción que permite incluir una plantilla de variables
+# de entorno en el repositorio.
+# Debe contener únicamente nombres de variables y valores
+# de ejemplo, nunca credenciales reales.
+!.env.example
+
+
+# ============================================================
+# REGISTROS DE EJECUCIÓN (LOGS)
+# ============================================================
+
+# Archivos de registro generados durante la ejecución de programas.
+# Pueden contener mensajes informativos, advertencias, errores,
+# información de depuración y datos de rendimiento.
+*.log
+
+
+# ============================================================
+# CACHÉ Y ARCHIVOS TEMPORALES
+# ============================================================
+
+# Directorio genérico utilizado por distintas herramientas
+# y bibliotecas para almacenar datos reutilizables y acelerar
+# futuras ejecuciones.
+.cache/
+
+# Directorio personalizado de caché de Matplotlib.
+# Puede almacenar información sobre fuentes tipográficas
+# y otros recursos utilizados para generar representaciones.
+.mpl-cache/
+
+# Directorio personalizado de caché de pip.
+# Almacena paquetes descargados y archivos reutilizables
+# para evitar descargarlos nuevamente.
+.pip-cache/
+
+
+# ============================================================
+# RESULTADOS Y ARCHIVOS GENERADOS
+# ============================================================
+
+# Directorio destinado a almacenar resultados generados
+# automáticamente durante la ejecución del proyecto.
+artifacts/

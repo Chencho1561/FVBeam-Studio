@@ -1,0 +1,22 @@
+# - YAML (.yaml, .yml): legible y flexible. Ideal para archivos
+#   de configuración, parámetros y estructuras jerárquicas.
+#
+# - JSON (.json): formato estructurado que utiliza llaves y
+#   corchetes. Habitual en APIs e intercambio de datos entre
+#   aplicaciones. No admite comentarios de forma estándar.
+#
+# - TOML (.toml): formato orientado a la configuración mediante
+#   pares clave-valor y secciones. Más explícito y restrictivo
+#   que YAML. Habitual en proyectos Python (pyproject.toml).
+#
+# - CSV (.csv): formato tabular organizado en filas y columnas,
+#   generalmente separadas por comas. Ideal para datos numéricos,
+#   experimentales y estadísticos, pero no para jerarquías.
+#
+# - XML (.xml): formato jerárquico basado en etiquetas.
+#   Permite representar documentos y estructuras complejas,
+#   aunque resulta más verboso que YAML o JSON.
+#
+# - INI (.ini): formato sencillo de configuración basado en
+#   secciones y pares clave-valor, con capacidad limitada
+#   para representar estructuras complejas.

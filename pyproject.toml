@@ -1,0 +1,122 @@
+# ============================================================
+# SISTEMA DE CONSTRUCCIÓN
+# ============================================================
+
+[build-system]
+requires = ["setuptools>=68"]           # Dependencias de construcción.
+build-backend = "setuptools.build_meta" # Motor de construcción del paquete.
+
+
+# ============================================================
+# METADATOS DEL PROYECTO
+# ============================================================
+
+[project]
+name = "FVBeam-Studio"  # Nombre del paquete.
+version = "0.0.1"      # Versión actual del proyecto.
+description = "Simulador de haces vectoriales ópticos y su enfoque"
+readme = "README.md"    # Documento de presentación del proyecto.
+requires-python = ">=3.10" # Versión mínima de Python.
+
+# Dependencias necesarias para ejecutar la aplicación.
+dependencies = [
+    "numpy>=1.24",          # Arrays, matrices y cálculo numérico.
+    "scipy>=1.10",          # Algoritmos y métodos científicos.
+    "matplotlib>=3.7",      # Visualización y gráficas científicas.
+    "PySide6>=6.5",         # Interfaz gráfica mediante Qt 6.
+    "PyYAML>=6.0",          # Procesamiento de archivos YAML.
+    "markdown-it-py>=4.0",  # Procesamiento de Markdown.
+    "latex2mathml>=3.81",   # Conversión de LaTeX a MathML.
+    "pypdf>=6.0",           # Lectura y manipulación de documentos PDF.
+    "pdfplumber>=0.11",     # Extracción avanzada de contenido PDF.
+]
+
+
+# ============================================================
+# DEPENDENCIAS OPCIONALES
+# ============================================================
+
+[project.optional-dependencies]
+
+# Herramientas adicionales para el desarrollo del proyecto.
+dev = [
+    "pytest>=7.0",      # Pruebas automatizadas.
+]
+
+
+# ============================================================
+# ENLACES DEL PROYECTO
+# ============================================================
+
+[project.urls]
+Repository = "https://github.com/Chencho1561/FVBeam-Studio"
+Releases = "https://github.com/Chencho1561/FVBeam-Studio/releases"
+
+
+# ============================================================
+# PUNTOS DE ENTRADA
+# ============================================================
+
+[project.scripts]
+
+# Crea un comando de terminal llamado fvbeam-studio que ejecuta
+# la función main() del módulo fvbeam_studio.main.
+fvbeam-studio = "fvbeam_studio.main:main"
+
+
+# ============================================================
+# LOCALIZACIÓN DE PAQUETES
+# ============================================================
+
+[tool.setuptools.packages.find]
+
+# Indica a setuptools que busque los paquetes Python dentro
+# del directorio src/ en lugar de la raíz del proyecto.
+where = ["src"]
+
+
+# ============================================================
+# RECURSOS INTERNOS DEL PAQUETE
+# ============================================================
+
+[tool.setuptools.package-data]
+
+# Incluye recursos gráficos necesarios para la interfaz.
+"fvbeam_studio" = [
+    "ui/resources/icons/*.svg",
+    "ui/resources/images/*.png"
+]
+
+# Incluye hojas de estilo Qt (Qt Style Sheets).
+"fvbeam_studio.ui.resources.styles" = ["*.qss"]
+
+
+# ============================================================
+# ARCHIVOS DE DATOS ADICIONALES
+# ============================================================
+
+[tool.setuptools.data-files]
+
+# Instala documentos PDF de teoría en un directorio compartido.
+"share/fvbeam-studio/teoria-pdf" = ["teoria-pdf/*.pdf"]
+
+# Incluye documentación teórica, imágenes y documentos PDF.
+"share/fvbeam-studio/Teoría" = [
+    "docs/Teoría/*.md",
+    "docs/Teoría/*.png",
+    "docs/Teoría/*.pdf"
+]
+
+
+# ============================================================
+# CONFIGURACIÓN DE PYTEST
+# ============================================================
+
+[tool.pytest.ini_options]
+
+# Directorio donde pytest buscará las pruebas automatizadas.
+testpaths = ["tests"]
+
+# Añade src/ a la ruta de búsqueda de módulos de Python
+# durante la ejecución de las pruebas.
+pythonpath = ["src"]
