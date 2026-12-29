@@ -88,7 +88,6 @@ where = ["src"]
 ]
 
 # Incluye hojas de estilo Qt (Qt Style Sheets).
-"fvbeam_studio.ui.resources.styles" = ["*.qss"]
 
 
 # ============================================================
