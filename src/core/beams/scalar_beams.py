@@ -1,4 +1,4 @@
-"""Amplitudes complejas de pupila."""
+"""Amplitudes escalares sobre la pupila."""
 
 # Biblioteca de cálculo numérico y operaciones vectorizadas.
 import numpy as np
