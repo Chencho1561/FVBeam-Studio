@@ -24,14 +24,13 @@ def vortex(rho: RealArray, phi: RealArray, beta: float, charge: int) -> ComplexA
     # beta: parámetro que controla la anchura del haz.
     # charge: carga topológica.
 
-
-# np.errstate permite modificar temporalmente el tratamiento de los errores numéricos de NumPy dentro del bloque with.
-# over="ignore": ignora las advertencias por desbordamiento, cuando un resultado supera el máximo valor representable.
-# invalid="ignore": ignora las advertencias por operaciones matemáticas inválidas, como multiplicar cero por infinito.
-# Al salir del bloque with se recupera la configuración anterior.
-with np.errstate(over="ignore", invalid="ignore"):
-    return (
-        (np.sqrt(2) * rho / beta) ** abs(charge)
-        * gaussian(rho, beta)
-        * np.exp(1j * charge * phi)
-    )
+    # np.errstate permite modificar temporalmente el tratamiento de los errores numéricos de NumPy dentro del bloque with.
+    # over="ignore": ignora las advertencias por desbordamiento, cuando un resultado supera el máximo valor representable.
+    # invalid="ignore": ignora las advertencias por operaciones matemáticas inválidas, como multiplicar cero por infinito.
+    # Al salir del bloque with se recupera la configuración anterior.
+    with np.errstate(over="ignore", invalid="ignore"):
+        return (
+            (np.sqrt(2) * rho / beta) ** abs(charge)
+            * gaussian(rho, beta)
+            * np.exp(1j * charge * phi)
+        )
